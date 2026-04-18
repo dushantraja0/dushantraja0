@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Dushant Raja 👋
 
-<!--
-**dushantraja0/dushantraja0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring DevOps & Network Engineer | BSCS @ SZABIST Islamabad
+I am a 6th-semester Computer Science student focused on building and managing reliable systems through **Linux Administration**, **Infrastructure Automation**, and **Network Design**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Technical Skills
+- **Systems & DevOps:** Linux (CLI), VMware Workstation, Git & GitHub.
+- **Networking:** Network Infrastructure Design, Routing & Switching, Cisco Packet Tracer.
+- **Programming:** C++, Python, Bash Scripting.
+- **Community:** Core Team Member at **Microsoft Learn Student Ambassadors (MLSA)**.
+
+---
+
+### 📫 Connect with me:
+[LinkedIn](https://linkedin.com/in/dushant-raja-b688812bb) | [Email](mailto:dushantraja0@gmail.com)

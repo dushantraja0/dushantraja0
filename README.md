@@ -2,7 +2,7 @@
 
 🚀 Aspiring DevOps & Network Engineer | BSCS @ SZABIST Islamabad
 
-I am a 6th-semester Computer Science student focused on building and managing reliable systems through Linux Administration, Infrastructure Automation, and Network Design.
+I am a final year Computer Science student focused on building and managing reliable systems through Linux Administration, Infrastructure Automation, and Network Design.
 
 ## 🛠 Technical Skills
 
